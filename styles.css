@@ -1,0 +1,185 @@
+:root {
+    --cream: #fff8ee;
+    --ink: #2b1d18;
+    --red: #b4232c;
+    --red-deep: #7d1520;
+    --green: #1f6b45;
+    --green-deep: #0f3d28;
+    --gold: #d4a017;
+    --card: #fffdf8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: "Nunito", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.55) 0 2px, transparent 3px),
+        radial-gradient(circle at 78% 12%, rgba(255, 255, 255, 0.45) 0 2px, transparent 3px),
+        radial-gradient(circle at 30% 80%, rgba(255, 255, 255, 0.4) 0 1.5px, transparent 3px),
+        radial-gradient(circle at 88% 70%, rgba(255, 255, 255, 0.5) 0 2px, transparent 3px),
+        linear-gradient(180deg, #123524 0%, #1c4a34 42%, #8f1d2c 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+h1,
+h2 {
+    font-family: "Mountains of Christmas", Georgia, serif;
+    color: var(--red-deep);
+    margin: 0.2rem 0;
+}
+
+h1 {
+    font-size: 2.6rem;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: var(--green);
+}
+
+.card {
+    width: min(720px, 100%);
+    background: var(--card);
+    border: 4px solid var(--red);
+    border-radius: 1.4rem;
+    box-shadow: 0 18px 40px rgba(20, 8, 8, 0.28), inset 0 0 0 6px var(--cream);
+    padding: 2rem 1.6rem 1.8rem;
+}
+
+.ornament {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.lead {
+    margin: 0.8rem 0 1.2rem;
+}
+
+fieldset {
+    border: 2px dashed var(--green);
+    border-radius: 1rem;
+    margin: 0 0 1.2rem;
+    padding: 0.8rem;
+    display: grid;
+    gap: 0.55rem;
+}
+
+legend {
+    padding: 0 0.4rem;
+    color: var(--green-deep);
+    font-weight: 700;
+}
+
+.picker input[type="radio"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.picker label {
+    display: block;
+    padding: 0.7rem 1rem;
+    border-radius: 999px;
+    background: #f3efe4;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.picker label:hover {
+    border-color: var(--gold);
+}
+
+.picker input[type="radio"]:focus-visible + label {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+.picker input[type="radio"]:checked + label {
+    background: var(--green);
+    color: #fffaf2;
+    border-color: var(--gold);
+}
+
+button,
+.back a {
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    color: #fffaf2;
+    background: var(--red);
+    border: none;
+    border-radius: 999px;
+    padding: 0.75rem 1.4rem;
+    cursor: pointer;
+}
+
+button:hover,
+.back a:hover {
+    background: var(--red-deep);
+}
+
+.madlib {
+    text-align: left;
+    font-size: 1.15rem;
+    line-height: 2.1;
+}
+
+.madlib p {
+    margin: 0 0 0.9rem;
+}
+
+.blank {
+    width: 11rem;
+    max-width: 70%;
+    margin: 0 0.05rem;
+    padding: 0 0.15rem 0.05rem;
+    border: none;
+    border-bottom: 2px solid var(--red);
+    background: transparent;
+    color: var(--green-deep);
+    font: inherit;
+    font-weight: 700;
+    text-align: center;
+}
+
+.blank::placeholder {
+    color: #b7a394;
+    font-size: 0.82em;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.blank:focus {
+    outline: none;
+    border-bottom-color: var(--gold);
+    background: #fff6df;
+}
+
+.player-name {
+    color: var(--red);
+    font-weight: 700;
+}
+
+.back {
+    margin: 1.2rem 0 0;
+}

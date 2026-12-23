@@ -1,32 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="mainPage" href="main.html">
         <link rel="stylesheet" href="styles.css">
-        <script src="kat.js" defer></script>
-        <title>My Libz</title>
-        <h1>Welcome to your own mad libs.</h1>
-        <h2>Personalized for you.</h2>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+        <title>KatLibz</title>
     </head>
+    <body class="picker">
+        <main class="card">
+            <p class="ornament" aria-hidden="true">❄</p>
+            <h1>Welcome to your own mad libs.</h1>
+            <h2>Personalized for you.</h2>
+            <p class="lead">Check who is playing, then submit!</p>
 
-    <body>
-        <p>Check who is playing, then submit!</p> 
-
-        <form action="/main.html">
-            <input type="radio" id="am" value="Amelia">
-            <label for="am">Amelia</label><br>
-            <input type="radio" id="av" value="Avery">
-            <label for="av">Avery</label><br>
-            <input type="radio" id="ka" value="Kat">
-            <label for="ka">Kat</label><br>
-            <input type="radio" id="kr" value="Kristen">
-            <label for="kr">Kristen</label><br>
-            <input type="radio" id="mi" value="Michael">
-            <label for="mi">Michael</label><br>
-            <input type="radio" id="w" value="Wyatt">
-            <label for="w">Wyatt</label><br>
-        </form>
+            <form action="main.html" method="get">
+                <fieldset>
+                    <legend>Who is playing?</legend>
+                    <input type="radio" id="am" name="player" value="Amelia" required>
+                    <label for="am">Amelia</label>
+                    <input type="radio" id="av" name="player" value="Avery">
+                    <label for="av">Avery</label>
+                    <input type="radio" id="j" name="player" value="Jack">
+                    <label for="j">Jack</label>
+                    <input type="radio" id="ka" name="player" value="Kat">
+                    <label for="ka">Kat</label>
+                    <input type="radio" id="kr" name="player" value="Kristen">
+                    <label for="kr">Kristen</label>
+                    <input type="radio" id="mi" name="player" value="Michael">
+                    <label for="mi">Michael</label>
+                    <input type="radio" id="w" name="player" value="Wyatt">
+                    <label for="w">Wyatt</label>
+                </fieldset>
+                <button type="submit">Open my mad lib</button>
+            </form>
+        </main>
     </body>
 </html>
